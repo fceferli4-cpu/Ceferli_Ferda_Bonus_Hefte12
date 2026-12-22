@@ -6,7 +6,7 @@ C# WinForms (.NET Framework 4.8). students.json faylından tələbələri oxuyur
 TelebeIdxalcisi.sln faylını Visual Studio-da açın və F5 basın.
 
 ## Uğurlu yükləmə
-![Uğurlu yükləmə](screenshots/ugurlu.jpg)
+![Uğurlu yükləmə](screenshots/ugurlu.jpeg)
 
 ## Fayl olmayan hal
-![Fayl tapılmadı](screenshots/ugursuzz.jpg)
+![Fayl tapılmadı](screenshots/ugursuzz.jpeg)
